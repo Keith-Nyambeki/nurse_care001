@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NurseCare App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>NurseCare 🩺</h1>
+    <p>Your quick nursing assistant</p>
+
+    <label for="symptoms">Enter Symptoms:</label>
+    <input type="text" id="symptoms" placeholder="e.g., fever, cough">
+
+    <label for="age">Enter Age:</label>
+    <input type="number" id="age" placeholder="e.g., 25">
+
+    <label for="duration">How long (in days)?:</label>
+    <input type="number" id="duration" placeholder="e.g., 3">
+
+    <button onclick="getAdvice()">Get Advice</button>
+
+    <!-- Advice output box -->
+    <div class="advice-box" id="advice"></div>
+
+    <!-- Repeat voice button -->
+    <button onclick="repeatAdvice()" id="repeatBtn" style="display:none;">🔁 Repeat Advice</button>
+
+    <button onclick="consultNurse()">Consult Nurse (Pay)</button>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+    <!-- Loading spinner -->
+    <div id="loading" class="spinner"></div>
+
+    <!-- Nurse helper emoji -->
+    <div id="nurse" class="nurse">👩‍⚕️</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    
